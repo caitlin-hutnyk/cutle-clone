@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cutle</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <h1 class="title"><span class="title-cut">CUT</span><span class="title-le">LE</span></h1>
+      <canvas id="game-canvas" width="500" height="500"></canvas>
+      <div id="feedback">
+        <p id="instruction">Click and drag to cut in half</p>
+        <p id="result-message" class="hidden"></p>
+        <p id="off-center" class="hidden"></p>
+      </div>
+      <button id="new-shape">New Shape</button>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
